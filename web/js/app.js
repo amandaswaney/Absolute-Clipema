@@ -6,8 +6,10 @@ import * as create from './create.js';
 import * as admin from './admin.js';
 import { bulkImport } from './import.js';
 import * as vlipsy from './vlipsy.js';
+import { pauseWhenHidden } from './background.js';
 
 const root = document.getElementById('app');
+pauseWhenHidden();
 let cleanup = null;
 
 const ROUTES = [
